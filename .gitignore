@@ -1,0 +1,9 @@
+# Visitor data (passwords, conversations)
+data/
+
+# Logs
+*.log
+/tmp/
+
+# macOS
+.DS_Store
